@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Search, Filter, MoreVertical, Banknote, CalendarDays, CheckCircle2, IndianRupee, Plus, AlertCircle, FileText, Award } from 'lucide-react';
+import { MoreVertical, Banknote, CheckCircle2, Plus, AlertCircle, FileText, Award } from 'lucide-react';
 import payrollData from '../../mockData/payroll.json';
 import staffData from '../../mockData/staff.json';
 import { useSearch } from '../../context/SearchContextProvider';

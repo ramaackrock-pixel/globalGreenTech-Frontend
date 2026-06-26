@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Images, Search, Calendar, User, AlignLeft, X } from 'lucide-react';
+import { Images, Calendar, User, AlignLeft, X } from 'lucide-react';
 import { useSearch } from '../../context/SearchContextProvider';
 
 interface JobPhoto {

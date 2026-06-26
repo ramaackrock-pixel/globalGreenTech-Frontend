@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { ShoppingCart, Plus, Minus, Trash2, CreditCard, Search, Package, Clock, CalendarDays, User, Tag, Receipt } from 'lucide-react';
+import { ShoppingCart, Plus, Minus, Trash2, CreditCard, Search, Package, Clock, CalendarDays, User, Receipt } from 'lucide-react';
 import inventoryData from '../../mockData/inventory.json';
 import customersData from '../../mockData/customers.json';
 

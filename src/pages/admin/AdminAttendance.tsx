@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { CalendarClock, CheckCircle, Clock } from 'lucide-react';
+import { CheckCircle, Clock } from 'lucide-react';
 import staffData from '../../mockData/staff.json';
 import { useSearch } from '../../context/SearchContextProvider';
 

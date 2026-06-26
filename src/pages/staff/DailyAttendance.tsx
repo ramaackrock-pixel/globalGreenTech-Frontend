@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { LogIn, LogOut, Clock, Calendar } from 'lucide-react';
+import { LogIn, LogOut, Calendar } from 'lucide-react';
 
 const DailyAttendance: React.FC = () => {
   const [time, setTime] = useState(new Date());

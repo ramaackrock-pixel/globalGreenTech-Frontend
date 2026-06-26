@@ -5,7 +5,7 @@ import customersData from '../../mockData/customers.json';
 const CustomerWarranties: React.FC = () => {
   const [searchTerm, setSearchTerm] = useState('');
   
-  const [me, setMe] = useState<any>(() => {
+  const [me] = useState<any>(() => {
     const saved = localStorage.getItem('customers_data');
     if (saved) {
       const parsed = JSON.parse(saved);
@@ -42,7 +42,7 @@ const CustomerWarranties: React.FC = () => {
       </div>
 
       <div className="grid grid-cols-1 xl:grid-cols-2 gap-6">
-        {filteredProducts.map(product => {
+        {filteredProducts.map((product: any) => {
           // Mock some logic for active/expired
           const endYear = parseInt(product.warrantyEnd.split('-')[0]);
           const isActive = endYear >= new Date().getFullYear();
@@ -83,7 +83,7 @@ const CustomerWarranties: React.FC = () => {
                 <div>
                   <h3 className="text-xs font-bold text-on-surface-variant uppercase tracking-widest mb-3 border-b border-surface-container-highest pb-2">Covered Under Warranty</h3>
                   <div className="grid grid-cols-2 gap-y-2 gap-x-4">
-                    {product.coveredItems.map((item, idx) => (
+                    {product.coveredItems.map((item: any, idx: number) => (
                       <div key={idx} className="flex items-center gap-2">
                         <div className="w-1.5 h-1.5 rounded-full bg-primary"></div>
                         <span className="text-sm font-medium text-on-surface">{item}</span>

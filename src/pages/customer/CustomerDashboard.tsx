@@ -3,7 +3,7 @@ import { AlertCircle, Wrench, ShieldCheck, CalendarCheck, MoreHorizontal, FileTe
 import customersData from '../../mockData/customers.json';
 
 const CustomerDashboard: React.FC = () => {
-  const [me, setMe] = useState<any>(() => {
+  const [me] = useState<any>(() => {
     const saved = localStorage.getItem('customers_data');
     if (saved) {
       const parsed = JSON.parse(saved);
@@ -144,7 +144,7 @@ const CustomerDashboard: React.FC = () => {
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-surface-container-highest">
-                  {me.products.map(product => (
+                  {me.products.map((product: any) => (
                     <tr key={product.id} className="hover:bg-surface-container/50 transition-colors group">
                       <td className="px-6 py-5">
                         <div className="font-bold text-on-surface mb-1">{product.name}</div>

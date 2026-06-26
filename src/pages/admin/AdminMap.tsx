@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { MapPin, Navigation, Clock, User, Camera, CalendarDays } from 'lucide-react';
+import { MapPin, Navigation, User, Camera } from 'lucide-react';
 import staffData from '../../mockData/staff.json';
 
 const AdminMap: React.FC = () => {
@@ -62,7 +62,7 @@ const AdminMap: React.FC = () => {
                   <p className="text-sm font-medium text-slate-500">No staff currently checked-in.</p>
                 </div>
               ) : (
-                activeLocations.map((loc, index) => (
+                activeLocations.map((loc) => (
                   <div 
                     key={loc.id} 
                     className={`flex gap-4 group cursor-pointer transition-all ${selectedStaffId === loc.assignedTo ? 'scale-[1.02]' : ''}`}
@@ -153,7 +153,7 @@ const AdminMap: React.FC = () => {
                     <p className="text-slate-400 font-bold uppercase tracking-widest text-sm bg-white/80 px-4 py-2 rounded-xl backdrop-blur-sm">Waiting for GPS signals...</p>
                  </div>
               ) : (
-                activeLocations.map((loc, index) => {
+                activeLocations.map((loc) => {
                   const lat = loc.locationData ? parseFloat(loc.locationData.lat) : 10.7905;
                   const lng = loc.locationData ? parseFloat(loc.locationData.lng) : 78.7047;
                   

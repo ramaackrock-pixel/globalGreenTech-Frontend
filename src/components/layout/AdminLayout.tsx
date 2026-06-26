@@ -10,7 +10,6 @@ import {
   Bell,
   Search,
   Menu,
-  Navigation,
   Images,
   ShieldCheck,
   Banknote,

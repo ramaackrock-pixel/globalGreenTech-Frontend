@@ -86,7 +86,7 @@ const AdminTasks: React.FC = () => {
     return filteredTypes && filteredStatus && filteredAssigned && searchResults && filteredDate;
   })
 
-  function handleAddAdminTasks(e: React.FormEvent, customerName?: string) {
+  function handleAddAdminTasks(e: React.FormEvent) {
     e.preventDefault();
 
     const id = `T${tasks.length + 1}`;
